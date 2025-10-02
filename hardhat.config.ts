@@ -14,9 +14,7 @@ const config: HardhatUserConfig = {
     },
   },
   etherscan: {
-    apiKey: {
-      bsc: process.env.BSCSCAN_API_KEY as string,
-    },
+    apiKey: process.env.BSCSCAN_API_KEY as string
   },
   solidity: "0.8.28",
 };
